@@ -1,0 +1,17 @@
+{
+  "knn_best": {
+    "k": 1,
+    "metric": "manhattan",
+    "val_acc": 0.8,
+    "test_acc": 0.875
+  },
+  "svm_best": {
+    "params": {
+      "kernel": "rbf",
+      "C": 10.0,
+      "gamma": "scale"
+    },
+    "val_acc": 0.8125,
+    "test_acc": 0.7625
+  }
+}

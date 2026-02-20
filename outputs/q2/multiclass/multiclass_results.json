@@ -1,0 +1,16 @@
+{
+  "knn_best": {
+    "k": 5,
+    "metric": "manhattan",
+    "val_acc": 0.657487091222031,
+    "test_acc": 0.6656441717791411
+  },
+  "svm_best": {
+    "params": {
+      "kernel": "linear",
+      "C": 0.1
+    },
+    "val_acc": 0.7538726333907056,
+    "test_acc": 0.7914110429447853
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "model_name": "lenet",
+  "first_global_min_val_loss_epoch": 50,
+  "first_global_max_val_acc_epoch": 50,
+  "val_loss_min": 0.003896288675069809,
+  "val_acc_max": 0.9786,
+  "recommendation": "For lenet, both criteria agree at epoch 50. Use that checkpoint."
+}

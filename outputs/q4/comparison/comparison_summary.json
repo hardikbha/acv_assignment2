@@ -1,0 +1,8 @@
+{
+  "baseline_best_val_acc": 0.8826,
+  "pretrained_best_val_acc": 0.872,
+  "lenet_best_val_acc": 0.9786,
+  "baseline_test_acc": 0.891,
+  "pretrained_test_acc": 0.8836,
+  "lenet_test_acc": 0.98
+}

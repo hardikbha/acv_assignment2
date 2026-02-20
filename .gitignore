@@ -1,0 +1,21 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Local temporary data created by download scripts
+temp_data/
+
+# GitHub hard-limit exclusions (>100 MB single file)
+data/cifar10/cifar-10-python.tar.gz
+outputs/q2/features/train.csv
+outputs/q2/binary/binary_csv/train.csv
+outputs/q2/multiclass/svm_ovr_multiclass.joblib

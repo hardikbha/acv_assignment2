@@ -1,0 +1,8 @@
+{
+  "model_name": "pretrained_mlp",
+  "first_global_min_val_loss_epoch": 20,
+  "first_global_max_val_acc_epoch": 20,
+  "val_loss_min": 0.025313431030511858,
+  "val_acc_max": 0.872,
+  "recommendation": "For pretrained_mlp, both criteria agree at epoch 20. Use that checkpoint."
+}

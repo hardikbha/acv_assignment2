@@ -1,0 +1,9 @@
+{
+  "best_params": {
+    "kernel": "rbf",
+    "C": 10.0,
+    "gamma": "scale"
+  },
+  "val_acc": 0.98125,
+  "test_acc": 0.975
+}

@@ -1,0 +1,8 @@
+{
+  "model_name": "baseline_mlp",
+  "first_global_min_val_loss_epoch": 20,
+  "first_global_max_val_acc_epoch": 20,
+  "val_loss_min": 0.023288458198308944,
+  "val_acc_max": 0.8826,
+  "recommendation": "For baseline_mlp, both criteria agree at epoch 20. Use that checkpoint."
+}

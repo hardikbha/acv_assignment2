@@ -1,0 +1,5 @@
+{
+  "best_model": "lenet",
+  "score": 0.98,
+  "justification": "Best model selected using highest available generalization score (test accuracy when available, else validation accuracy). Selected: lenet with score=0.9800."
+}

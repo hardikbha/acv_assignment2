@@ -1,0 +1,6 @@
+{
+  "model": "smallcnn",
+  "first_global_min_val_loss_epoch": 20,
+  "first_global_max_val_acc_epoch": 20,
+  "recommendation": "smallcnn: val-loss min and val-acc max align at epoch 20."
+}
